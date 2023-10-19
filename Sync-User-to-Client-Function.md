@@ -1,5 +1,3 @@
-Sync User to Client Function
-
 ## Overview
 
 The `syncUser2Client` function is a PHP function designed to synchronize user data to client data within the context of WHMCS hooks. It is part of a custom module that provides two-way data synchronization between users and clients.
